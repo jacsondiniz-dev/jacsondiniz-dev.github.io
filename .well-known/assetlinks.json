@@ -1,1 +1,13 @@
-[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"com.umdiadecadavez.app","sha256_cert_fingerprints":["29:BA:BD:24:8F:45:90:CF:72:50:F5:00:7A:76:B4:C3:07:B5:49:FD:20:FE:4C:DC:9E:14:DF:52:01:C8:E5:FE"]}}]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.umdiadecadavez.app",
+      "sha256_cert_fingerprints": [
+        "4E:85:38:FA:6E:BF:65:C1:73:6D:DE:F6:58:F5:E7:68:AF:3C:DC:04:6C:01:62:A2:2D:44:E8:B2:93:56:B3:41",
+        "29:BA:BD:24:8F:45:90:CF:72:50:F5:00:7A:76:B4:C3:07:B5:49:FD:20:FE:4C:DC:9E:14:DF:52:01:C8:E5:FE"
+      ]
+    }
+  }
+]
